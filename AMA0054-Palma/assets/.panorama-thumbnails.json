@@ -4,11 +4,11 @@
       "pose": {
         "pitch": 3,
         "yaw": -7,
-        "fov": 98
+        "fov": 105
       },
-      "signature": "86dd98ac6ba43d0fed83c4c52b4ac664a7b0f43bf4ddefc8dc1fda6ce6bf3435",
-      "outputSize": 178700,
-      "outputMtime": 1796075893792.4683
+      "signature": "c66c606cad71c6736a95667593dad101f00d051098a5f5f49af1c60aa5802bbf",
+      "outputSize": 232282,
+      "outputMtime": 1796145662463.5366
     },
     "[\"Palma\",\"amenidades\",\"Fogata\"]": {
       "pose": {
@@ -16,9 +16,9 @@
         "yaw": 6,
         "fov": 102
       },
-      "signature": "a657582adbd2aba7fa780ae788038bd2d75435b49688df17320e2472190ea917",
-      "outputSize": 176690,
-      "outputMtime": 1796075898664.5586
+      "signature": "f37b96341b9a528fc3436901f08f8bbf709350ec924e8aa53f4c905af498f7c8",
+      "outputSize": 187740,
+      "outputMtime": 1796145601353.216
     },
     "[\"Palma\",\"amenidades\",\"Padel\"]": {
       "pose": {
@@ -26,19 +26,19 @@
         "yaw": 13,
         "fov": 90
       },
-      "signature": "d17c2281ed20de8c760f1bf2f8a48ffa4c3461cddec3125581d142c9e27cf9c6",
-      "outputSize": 185939,
-      "outputMtime": 1796075919610.6687
+      "signature": "bef42337d7dfb2cda19aca7fab920949b9011b9d49e5f70a07510d6c4a0cd0fe",
+      "outputSize": 174465,
+      "outputMtime": 1796147844762.0786
     },
     "[\"Palma\",\"amenidades\",\"Wetlands\"]": {
       "pose": {
         "pitch": 0,
-        "yaw": -28,
+        "yaw": -38,
         "fov": 96
       },
-      "signature": "7489c47cc75267a7b5307c71ef4cb37693fd30fd96bd8fcbc9e179c18758dc5b",
-      "outputSize": 159821,
-      "outputMtime": 1796075923117.9275
+      "signature": "fa9b188c1b3955e42a1ad9abf3c5945d31a7f31b7dbd305bdd2624a0940ea44f",
+      "outputSize": 166591,
+      "outputMtime": 1796147847351.9734
     },
     "[\"Palma\",\"amenidades\",\"Gym\"]": {
       "pose": {
@@ -49,6 +49,26 @@
       "signature": "d1b9b0d2c90fbeb81d1dc6520f85dd58f0be0db8e81e26c928af66942eac1cf5",
       "outputSize": 204527,
       "outputMtime": 1796075911806.191
+    },
+    "[\"Palma\",\"amenidades\",\"Lobby\"]": {
+      "pose": {
+        "pitch": 2,
+        "yaw": 48,
+        "fov": 116
+      },
+      "signature": "af2b21e81ed8b4c5a1d49092cc6451f9aa4dcf69d95d89df8d1cfc01620b8e76",
+      "outputSize": 106796,
+      "outputMtime": 1796145593682.5286
+    },
+    "[\"Palma\",\"amenidades\",\"Circulacion\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 33,
+        "fov": 90
+      },
+      "signature": "85f2e98c3b72176b4ddd47605dbf859fe4bba94b49a135fe021eaa4edca61241",
+      "outputSize": 217631,
+      "outputMtime": 1796147878847.0298
     }
   }
 }
